@@ -3,19 +3,25 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Web Chatbot</title>
+  <title>Web Chatbot (Gemini)</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <div class="chat-container">
     <header class="chat-header">
       <h1>Web Chatbot</h1>
-      <span class="status">● Online</span>
+      <span class="status">● Gemini AI</span>
     </header>
+
+    <!-- 新增：API Key 輸入列 -->
+    <div class="api-key-bar">
+      <input type="password" id="api-key-input" placeholder="貼上你的 Google Gemini API Key...">
+      <button type="button" id="save-key-btn">儲存</button>
+    </div>
 
     <main id="chat-messages" class="chat-messages">
       <div class="message bot">
-        <div class="bubble">哈囉！我是你的網頁聊天機器人，有什麼我可以幫忙的嗎？</div>
+        <div class="bubble">哈囉！請先在上方輸入你的 Google Gemini API Key，我們就可以開始聊天囉！</div>
       </div>
     </main>
 
